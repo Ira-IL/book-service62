@@ -10,7 +10,7 @@ const Author = sequelize.define('Author', {
             notEmpty: true
         }
     },
-    birthday: {
+    birth_date: {
         type: DataTypes.DATEONLY,
         allowNull: false
     }
